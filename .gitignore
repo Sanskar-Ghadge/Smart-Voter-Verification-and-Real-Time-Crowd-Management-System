@@ -1,0 +1,17 @@
+# Node dependencies
+node_modules/
+dist/
+.eslintcache
+
+# Python environment & cache
+**/venv/
+__pycache__/
+*.pyc
+
+# Local environment secrets (Crucial for security!)
+.env
+.env.local
+
+# IDE configurations
+.vscode/
+.DS_Store
